@@ -1,4 +1,6 @@
-**Software Engineer | Node.js • .NET • Cloud (AWS)**
+**Software Engineer | Node.js • .NET • AWS | React & TypeScript**
+
+Backend-focused Software Engineer working on high-scale financial systems, distributed architecture, and legacy modernization (Credit, Billing, Cards, and Authorization).
 
 ### What I've been working on:
 
@@ -9,17 +11,17 @@
 ### Stack:
 
 **Backend & Infrastructure**
-- NodeJS
-- NestJS
-- Fastify
-- Express
-- .NET
-- AWS
+- NodeJS (NestJS, Fastify, Express)
+- .NET/C#
+- AWS (ECS, EKS, Lambda)
+- Docker
+- Terraform
 - Kubernetes
 
 **Frontend**
 - React
 - Next.js
+- Angular
 - TypeScript
 - Tailwind
 
@@ -27,7 +29,8 @@
 - SQLServer
 - MongoDB
 - PostgreSQL
-- SQLite
+- DynamoDB
+- Redis
 
 ### Connect with me
 [linkedin](https://www.linkedin.com/in/artspessoto/)
